@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NADRA Birth Registration Form – Fill Online & Download PDF | Shehzad Pic Resize Pro</title>
+<meta name="description" content="Fill the NADRA birth registration application form online in English and Urdu and download it as a print-ready PDF.">
+
+<script src="vendor/html2canvas.min.js"></script>
+<script src="vendor/jspdf.umd.min.js"></script>
+<style>
+:root{--bg:#e9ecef;--fg:#111;--bar:#fff;--bd:#cfd4da;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1d1f;--fg:#eee;--bar:#2a2b2e;--bd:#44474c}}
+:root[data-theme="dark"]{--bg:#1c1d1f;--fg:#eee;--bar:#2a2b2e;--bd:#44474c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,Arial,sans-serif}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bar);border-bottom:1px solid var(--bd);padding:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bar)}
+button{font:600 14px system-ui;padding:9px 14px;border-radius:8px;border:1px solid var(--bd);background:var(--bar);color:var(--fg)}
+button.p{background:#0b6b3a;color:#fff;border-color:#0b6b3a}
+#msg{font-size:12px;opacity:.8}
+#stage{display:flex;justify-content:center;padding:10px 0}
+#wrap{transform-origin:top left}
+#form{width:794px;min-height:1123px;background:#fff;color:#000;box-sizing:border-box;padding:18px 36px 14px;display:flex;flex-direction:column;justify-content:space-between;font:13px Arial,sans-serif;position:relative;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+.u{font-family:'Noto Nastaliq Urdu','Jameel Noori Nastaleeq',serif;direction:rtl;font-size:12px;line-height:1.9}
+.top{text-align:center;font:bold 12px Arial;letter-spacing:.2px;margin-bottom:2px}
+.hdr{display:flex;align-items:center;justify-content:space-between}
+.hdr .t{text-align:center;flex:1}
+.hdr .t b{font-size:16px;display:block}
+.logo{width:92px;text-align:center;font-weight:900;font-size:17px}
+.logo i{display:block;width:62px;height:56px;margin:0 auto 2px;border:3px double #000;border-radius:6px}
+.seal{width:92px;height:76px;border:3px double #000;border-radius:50%;font-size:9px;display:flex;align-items:center;justify-content:center;text-align:center}
+.row{display:flex;align-items:flex-end;gap:8px;min-height:30px}
+.en{width:128px;font-size:13px;white-space:nowrap}
+.fld{flex:1;border-bottom:1px solid #000;min-width:30px}
+input.t{width:100%;border:0;background:transparent;font:bold 16px Arial;outline:0;padding:2px 3px;color:#000}
+input.t{font-family:'Noto Nastaliq Urdu','Jameel Noori Nastaleeq',Arial,serif;font-weight:500;font-size:14px;direction:rtl;text-align:right;height:32px;line-height:2;padding:7px 4px 0;box-sizing:border-box}
+input.t.e{font-family:Arial,sans-serif;font-weight:700;font-size:17px;direction:ltr;text-align:left;line-height:normal;padding:2px 4px 0;height:28px}
+.row{min-height:26px}
+.att{min-height:118px!important}
+.ur{white-space:nowrap}
+.ur .n{font:12px Arial;direction:ltr;margin-left:4px}
+.boxes{display:flex;border:1px solid #000;margin-left:auto}
+.boxes input{width:32.5px;height:30px;box-sizing:border-box;border:0;border-right:1px solid #000;text-align:center;font:bold 18px Arial;background:transparent;outline:0;padding:0;color:#000}
+.boxes input:last-child{border-right:0}
+.cb{display:inline-block;width:27px;height:22px;border:1.5px solid #000;vertical-align:middle;text-align:center;font:bold 20px/20px Arial;cursor:pointer;box-sizing:border-box;margin:0 2px}
+.cb.on::after{content:"✓"}
+.inl{display:flex;align-items:center;gap:6px}
+.sp{flex:1}
+.box{border:1.5px solid #000;display:flex;flex-direction:column}
+.att{display:flex;border-bottom:1px solid #000;min-height:150px}
+.att .l{width:38%;border-right:1px solid #000;display:flex;align-items:flex-end;padding:4px;font-size:11px}
+.att .r{flex:1;display:flex;flex-direction:column}
+.att .r>div{border-bottom:1px solid #000;padding:2px 6px;min-height:28px}
+.att .r>div:last-child{border:0;display:flex;justify-content:space-between;align-items:flex-end;gap:6px}
+.off{padding:6px 10px}
+@media print{.bar{display:none}}
+.logo,.seal{width:100px;height:100px;border:0;border-radius:0;display:flex;align-items:center;justify-content:center}
+.logo img,.seal img{max-width:100%;max-height:100%;object-fit:contain}
+.dot{background:#f2f9f4;border-color:#1b7a46}
+.box{border-color:#1b7a46}
+.off{background:#eef5fb}
+.att .l{background:#f2f9f4}
+.top{color:#0b5d33}
+.hdr .t b{color:#0b5d33}
+.en{color:#1f3b2b}
+input.t,.boxes input,.sb{color:#0a2a66}
+input.t{padding-top:0!important;padding-bottom:6px!important}
+input.t.e{padding-top:2px!important;padding-bottom:0!important}
+.att .l{flex-direction:column;justify-content:space-between!important;align-items:stretch!important}
+.att .l .stamp{width:70%;max-height:62px;object-fit:contain;margin:auto}
+.att .l span{text-align:right}
+.att .l{position:relative}
+.att .l .stamp{position:absolute!important;left:50%;top:50%;transform:translate(-50%,-50%);width:66%!important;max-height:none!important;margin:0!important}
+.mk{position:relative;min-height:66px}
+.mk .stamp{position:absolute!important;left:50%;top:50%;transform:translate(-50%,-50%);width:78%!important;max-height:none!important;margin:0!important}
+.sig{height:38px;width:auto;vertical-align:middle;margin:-8px 6px -6px;border-bottom:1px solid #000;padding:0 8px;transform:rotate(-2deg)}
+</style>
+
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="twitter:title" content="NADRA Birth Registration Form – Fill Online &amp; Download PDF | Shehzad Pic Resize Pro">
+<meta name="twitter:description" content="Fill the NADRA birth registration application form online in English and Urdu and download it as a print-ready PDF.">
+<meta name="twitter:image" content="https://shehzadeditpics.github.io/banner.jpg">
+<meta property="og:site_name" content="Shehzad Edit Pics">
+<meta property="og:title" content="NADRA Birth Registration Form – Fill Online &amp; Download PDF | Shehzad Pic Resize Pro">
+<meta property="og:description" content="Fill the NADRA birth registration application form online in English and Urdu and download it as a print-ready PDF.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shehzadeditpics.github.io/birth-registration-form.html">
+<meta property="og:image" content="https://shehzadeditpics.github.io/banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#8438df">
+<script src="pwa.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://shehzadeditpics.github.io/"},{"@type":"ListItem","position":2,"name":"NADRA Birth Registration Form","item":"https://shehzadeditpics.github.io/birth-registration-form.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"NADRA Birth Registration Form","url":"https://shehzadeditpics.github.io/birth-registration-form.html","description":"Fill the NADRA birth registration application form online in English and Urdu and download it as a print-ready PDF.","applicationCategory":"BusinessApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@type":"Organization","name":"Shehzad Edit Pics","url":"https://shehzadeditpics.github.io/"}}</script>
+<link rel="icon" href="icon-192.png"><link rel="stylesheet" href="studio.css"><script src="studio-common.js" defer></script>
+<style>@media print{@page{size:A4;margin:0}body{background:white!important}#stage{display:block!important;padding:0!important;width:794px!important;height:auto!important}#wrap{transform:none!important;margin:0!important;height:auto!important}#form{box-shadow:none!important}}</style><link rel="stylesheet" href="fonts.css">
+</head>
+<body class="studio-standalone document-paper" data-page="birth-registration-form">
+<h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">NADRA Birth Registration Form – Fill Online &amp; Download PDF</h1>
+<div class="bar">
+<a href="index.html" style="font:600 14px system-ui;color:inherit;text-decoration:none;padding:9px 6px">← Home</a><button class="p" id="dl">⬇ PDF Download</button>
+<button id="clr">Clear form</button><button type="button" onclick="window.print()">Print</button>
+<span id="msg">Form bharein, phir PDF download karein</span>
+</div>
+<div id="stage"><div id="wrap"><div id="form">
+
+<div>
+<div class="top">THIS FORM IS FOR OFFICE RECORD ONLY AND WILL NOT BE USED AS Birth REGISTRATION CERTIFICATE</div>
+<div class="hdr">
+<div class="logo"><img src="data:image/jpeg;base64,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" alt="NADRA"></div>
+<div class="t"><b class="u" style="font-size:17px">درخواست فارم برائے کمپیوٹرائزڈ پیدائش رجسٹریشن</b>
+<span class="u">کمپیوٹرائزڈ پیدائش رجسٹریشن کے حصول کے لئے درج ذیل فارم پرکر کے متعلقہ یونین کونسل سے رابطہ کریں</span></div>
+<div class="seal"><img src="img-1a402c034c.jpg" alt="KP"></div>
+</div>
+</div>
+
+<div class="row"><span class="en">Applicant Name</span><div class="fld"><input class="t"></div><span class="ur u"><span class="n">1:</span> درخواست دہندہ کا نام</span></div>
+<div class="row"><span class="sp"></span><div class="boxes" data-n="13"></div><span class="ur u" style="margin-left:6px"><span class="n">2:</span> درخواست دہندہ کا کمپیوٹرائزڈ شناختی کارڈ نمبر</span></div>
+<div class="row"><span class="en">Child Name</span><div class="fld"><input class="t"></div><span class="ur u"><span class="n">3:</span> بچے کا نام</span></div>
+<div class="row"><span class="en">Relation</span><div class="fld"><input class="t"></div><span class="ur u"><span class="n">4:</span> بچے کا درخواست دہندہ سے رشتہ</span></div>
+<div class="row" style="justify-content:flex-end"><span class="inl u" style="direction:rtl"><span class="n" style="font:12px Arial">5:</span> جنس <span class="cb" data-g="s"></span> مرد <span class="cb" data-g="s"></span> عورت</span></div>
+<div class="row"><span class="en">Religion</span><div class="fld"><input class="t"></div><span class="ur u"><span class="n">6:</span> مذہب</span></div>
+<div class="row"><span class="en">Father Name</span><div class="fld"><input class="t"></div><span class="ur u"><span class="n">7:</span> والد کا نام</span></div>
+<div class="row"><span class="sp"></span><div class="boxes" data-n="13"></div><span class="ur u" style="margin-left:6px"><span class="n">8:</span> والد کا کمپیوٹرائزڈ شناختی کارڈ نمبر</span></div>
+<div class="row"><span class="en">Mother Name</span><div class="fld"><input class="t"></div><span class="ur u"><span class="n">9:</span> والدہ کا نام</span></div>
+<div class="row"><span class="sp"></span><div class="boxes" data-n="13"></div><span class="ur u" style="margin-left:6px"><span class="n">10:</span> والدہ کا کمپیوٹرائزڈ شناختی کارڈ نمبر</span></div>
+<div class="row"><span class="en">Grand Father Name</span><div class="fld"><input class="t"></div><span class="ur u"><span class="n">11:</span> دادا کا نام</span></div>
+<div class="row"><span class="sp"></span><div class="boxes" data-n="13"></div><span class="ur u" style="margin-left:6px"><span class="n">12:</span> دادا کا کمپیوٹرائزڈ شناختی کارڈ نمبر</span></div>
+<div class="row"><span class="en">District of Birth</span><div class="fld"><input class="t"></div><span class="ur u"><span class="n">13:</span> پیدائش کا ضلع</span></div>
+<div class="row"><span class="inl"><span class="en" style="width:auto;margin-right:20px">Vaccinated</span><span class="cb" data-g="v"></span>Yes <span class="cb" data-g="v" style="margin-left:24px"></span>No.</span><span class="sp"></span><div class="boxes" data-n="8" style="margin-left:0"></div><span class="ur u"><span class="n">14:</span> تاریخ پیدائش</span></div>
+<div class="row"><span class="en">Doctor / Midwife</span><span class="sp"></span><span class="inl u" style="direction:rtl"><span class="n" style="font:12px Arial">15:</span> جائے پیدائش <span class="cb" data-g="p"></span> ہسپتال <span class="cb" data-g="p"></span> گھر <span class="cb" data-g="p"></span> ہیلتھ سنٹر</span></div>
+<div class="row"><span class="en">Name</span><div class="fld"><input class="t"></div><span class="ur u"><span class="n">16:</span> ڈاکٹر/دائی کا نام</span></div>
+<div class="row"><span class="en" style="width:70px">Disability</span><span class="inl" style="font-size:12px"><span class="cb"></span>No.<span class="cb"></span>Blind<span class="cb"></span>Deaf<span class="cb"></span>Physical Disorder<span class="cb"></span>Mental Disorder<span class="cb"></span>Others</span><span class="sp"></span><span class="ur u"><span class="n">17:</span> معذوری</span></div>
+<div class="row"><div class="fld"><input class="t"></div><span class="ur u"><span class="n">18:</span> پتہ</span></div>
+<div class="row"><div class="fld" style="max-width:190px"><input class="t"></div><span class="u">ضلع</span><div class="fld"><input class="t"></div><span class="u">تحصیل</span><div class="fld" style="max-width:150px"><input class="t"></div><span class="u">یونین کونسل</span></div>
+<div class="row"><div class="fld" style="max-width:190px"><input class="t"></div><span class="u">تاریخ</span><div class="fld"><input class="t"></div><span class="ur u"><span class="n">19:</span> دستخط/نشان انگوٹھا درخواست دہندہ</span></div>
+
+<div class="box">
+<div class="att">
+<div class="l u" style="direction:rtl"><span>تصدیق کنندہ کی مہر</span></div>
+<div class="r">
+<div class="u" style="font-size:11px">گزیٹڈ افسران اس فارم کو تصدیق کرسکتے ہیں۔ عوام کے منتخب نمائندے اور نمبردار صرف اپنے حلقے یا گاؤں کے افراد کی تصدیق کرسکتے ہیں۔</div>
+<div class="u" style="font-size:11px">تصدیق: میں تصدیق کرتا/کرتی ہوں کہ درخواست دہندہ کو ذاتی طور پر جانتا ہوں اور جو کوائف اس فارم میں درج ہیں میرے علم کے مطابق درست ہیں</div>
+<div class="u" style="font-size:11px">تصدیق کنندہ کا نام اور عہدہ: <input class="t" value="نعمت اللہ" style="width:32%"> <span>عہدہ:</span> <input class="t" value="چیئرمین" style="width:26%"></div>
+<div class="u" style="font-size:11px">تصدیق کنندہ کا شناختی کارڈ نمبر: <input class="t e" value="12201-1835029-3" style="width:150px;font-size:15px;letter-spacing:.5px;border-bottom:1px solid #000"></div><div class="u" style="font-size:11px"><span>تصدیق کنندہ کے دستخط </span></div>
+</div>
+</div>
+<div class="off">
+<div class="u" style="text-align:center;font-weight:700;font-size:13px">برائے دفتری استعمال</div>
+<div class="row"><span class="inl"><span class="cb"></span><span class="u">نارمل</span><span class="cb"></span><span class="u">لیٹ</span></span><span class="sp"></span></div>
+<div class="row"><div class="fld" style="max-width:130px"><input class="t"></div><span class="u">تاریخ</span><div class="fld"><input class="t"></div><span class="u">دستخط و مہر سیکرٹری یونین کونسل</span></div>
+<div class="row"><span class="u">نام</span><div class="boxes" data-n="13" style="margin-left:0"></div></div>
+</div>
+</div>
+
+</div></div></div>
+
+<script>
+document.querySelectorAll('.boxes').forEach(function(b){
+  var n=+b.dataset.n;
+  for(var i=0;i<n;i++){var x=document.createElement('input');x.maxLength=1;x.inputMode='numeric';b.appendChild(x);}
+  b.addEventListener('input',function(e){
+    var t=e.target;t.value=t.value.replace(/\D/g,'');
+    if(t.value&&t.nextElementSibling)t.nextElementSibling.focus();
+  });
+  b.addEventListener('keydown',function(e){
+    if(e.key==='Backspace'&&!e.target.value&&e.target.previousElementSibling)e.target.previousElementSibling.focus();
+  });
+});
+document.querySelectorAll('.cb').forEach(function(c){
+  c.addEventListener('click',function(){
+    var g=c.dataset.g,was=c.classList.contains('on');
+    if(g)document.querySelectorAll('.cb[data-g="'+g+'"]').forEach(function(o){o.classList.remove('on')});
+    c.classList.toggle('on',!was);
+  });
+});
+var wrap=document.getElementById('wrap'),stage=document.getElementById('stage');
+function fit(){
+  var f=document.getElementById('form'),H=f.offsetHeight,s=Math.min(1,(window.innerWidth-12)/794);
+  wrap.style.transform='scale('+s+')';wrap.style.width='794px';wrap.style.height=H+'px';
+  stage.style.width=(794*s)+'px';stage.style.height=(H*s+20)+'px';stage.style.margin='0 auto';stage.style.display='block';
+}
+fit();document.fonts.ready.then(fit);window.addEventListener('resize',fit);
+document.querySelectorAll('.row').forEach(function(r){
+  var f=r.querySelector(':scope > .fld'),n=r.querySelector('.n');
+  if(!f||!(r.querySelector('.en')||(n&&n.textContent==='18:')))return;
+  var e=f.querySelector('input');e.classList.add('e');e.placeholder='English';
+  var f2=f.cloneNode(true),u=f2.querySelector('input');
+  u.classList.remove('e');u.classList.add('uc');u.placeholder='اردو';
+  f.style.maxWidth='none';f2.style.maxWidth='none';f.after(f2);
+  f.style.marginRight='4px';
+});
+var msg=document.getElementById('msg');
+var ucs=document.querySelectorAll('.uc');
+ucs.forEach(function(i){
+  i.placeholder='Roman Urdu → اردو';
+  i.addEventListener('change',function(){toUrdu([i])});
+  i.addEventListener('keydown',function(e){if(e.key==='Enter')i.blur()});
+});
+var D={hameed:'حمید',muhammad:'محمد',mohammad:'محمد',mohammed:'محمد',ali:'علی',ahmed:'احمد',ahmad:'احمد',khan:'خان',hussain:'حسین',hassan:'حسن',hasan:'حسن',bibi:'بی بی',fatima:'فاطمہ',ayesha:'عائشہ',aisha:'عائشہ',lahore:'لاہور',karachi:'کراچی',islamabad:'اسلام آباد',peshawar:'پشاور',quetta:'کوئٹہ',multan:'ملتان',rawalpindi:'راولپنڈی',faisalabad:'فیصل آباد',abdul:'عبد',abdullah:'عبداللہ',rehman:'رحمان',rahman:'رحمان',bashir:'بشیر',rashid:'رشید',nawaz:'نواز',sharif:'شریف',shah:'شاہ',malik:'ملک',butt:'بٹ',chaudhry:'چوہدری',bin:'بن',bint:'بنت',ibrahim:'ابراہیم',usman:'عثمان',umar:'عمر',omar:'عمر',bilal:'بلال',hamza:'حمزہ',zainab:'زینب',maryam:'مریم',sara:'سارہ',imran:'عمران',kashif:'کاشف',asif:'آصف',tariq:'طارق',iqbal:'اقبال',akram:'اکرم',akbar:'اکبر',saeed:'سعید',shahid:'شاہد',naveed:'نوید',javed:'جاوید',father:'والد',mother:'والدہ',son:'بیٹا',daughter:'بیٹی',brother:'بھائی',sister:'بہن',uncle:'چچا',grandfather:'دادا',islam:'اسلام',muslim:'مسلم',christian:'مسیحی',hindu:'ہندو',sikh:'سکھ'};
+var DG=[['kh','خ'],['gh','غ'],['sh','ش'],['ch','چ'],['th','تھ'],['jh','جھ'],['bh','بھ'],['dh','دھ'],['ph','پھ'],['zh','ژ'],['aa','ا'],['ee','ی'],['oo','و'],['ai','ے'],['au','او'],['ou','و']];
+var SG={b:'ب',p:'پ',t:'ت',j:'ج',d:'د',r:'ر',z:'ز',s:'س',f:'ف',q:'ق',k:'ک',g:'گ',l:'ل',m:'م',n:'ن',w:'و',v:'و',h:'ہ',y:'ی',c:'ک',x:'کس'};
+function lw(w){
+  var l=w.toLowerCase();if(D[l])return D[l];
+  var o='',i=0;
+  while(i<l.length){
+    var two=l.substr(i,2),hit=DG.find(function(d){return d[0]===two});
+    if(hit){o+=(i===0&&two==='aa')?'آ':hit[1];i+=2;continue}
+    var c=l[i],last=i===l.length-1;
+    if('aeiou'.indexOf(c)>-1){
+      if(i===0)o+=(c==='o'?'او':'ا');
+      else if(c==='o')o+='و';
+      else if(last&&c==='e')o+='ے';
+      else if(last&&c==='a')o+='ا';
+      else if(last&&c==='i')o+='ی';
+      else if(last&&c==='u')o+='و';
+    }else o+=SG[c]||c;
+    i++;
+  }
+  return o;
+}
+function loc(t){return t.split(/(\s+)/).map(function(p){return /^[A-Za-z]+$/.test(p)?lw(p):p}).join('')}
+async function toUrdu(list){
+  var items=list.filter(function(i){return /[A-Za-z]/.test(i.value)});
+  if(!items.length)return true;
+  var s=null;try{s=await claude.use('sample')}catch(e){}
+  if(!s){items.forEach(function(i){i.value=loc(i.value)});msg.textContent='Urdu ready ✓ (basic conversion, spelling check karein)';return true;}
+  msg.textContent='Urdu mein convert ho raha hai...';
+  items.forEach(function(i){i.disabled=true});
+  try{
+    var out=await s.json('Convert each Roman Urdu string in this JSON array into proper Urdu script. Transliterate names and places phonetically using standard Urdu spelling. Keep digits unchanged. Return ONLY a JSON array of strings, same length and order.\n'+JSON.stringify(items.map(function(i){return i.value})),{modelTier:'quick'});
+    items.forEach(function(i,k){if(typeof out[k]==='string')i.value=out[k]});
+    msg.textContent='Urdu ready ✓';return true;
+  }catch(e){
+    items.forEach(function(i){i.value=loc(i.value)});msg.textContent='Urdu ready (basic conversion, spelling check karein)';return true;
+  }finally{items.forEach(function(i){i.disabled=false})}
+}
+document.getElementById('clr').onclick=function(){
+  if(!confirm('Poora form clear karein?'))return;
+  document.querySelectorAll('#form input').forEach(function(i){i.value=''});
+  document.querySelectorAll('.cb').forEach(function(c){c.classList.remove('on')});
+};
+document.getElementById('dl').onclick=async function(){
+  var btn=this;btn.disabled=true;msg.textContent='PDF ban rahi hai...';
+  var old=wrap.style.transform;
+  try{
+    await toUrdu(Array.from(ucs));
+    await document.fonts.ready;
+    wrap.style.transform='none';
+    var canvas=await html2canvas(document.getElementById('form'),{scale:2,backgroundColor:'#fff',useCORS:true,onclone:function(doc){
+      var w=doc.defaultView;
+      doc.querySelectorAll('#form input').forEach(function(i){
+        var cs=w.getComputedStyle(i),d=doc.createElement('div');
+        for(var k=0;k<cs.length;k++){try{d.style.setProperty(cs[k],cs.getPropertyValue(cs[k]));}catch(e){}}
+        d.textContent=i.value;
+        d.style.display='inline-flex';d.style.alignItems='center';
+        d.style.justifyContent=cs.textAlign==='center'?'center':'flex-start';
+        d.style.lineHeight='normal';d.style.whiteSpace='nowrap';d.style.overflow='visible';
+        i.parentNode.replaceChild(d,i);
+      });
+    }});
+    wrap.style.transform=old;
+    var PH=210*canvas.height/canvas.width;var pdf=new window.jspdf.jsPDF({unit:'mm',format:[210,PH]});
+    pdf.addImage(canvas.toDataURL('image/jpeg',0.95),'JPEG',0,0,210,PH);
+    var data=pdf.output('arraybuffer');
+    if(typeof claude==='undefined'||!claude.use){pdf.save('NADRA_Birth_Registration_Form.pdf');msg.textContent='PDF download ho gayi ✓';return;}
+    var dls=await claude.use('downloads');
+    if(!dls){msg.textContent='Download is view mein available nahi.';return;}
+    await dls.save({filename:'NADRA_Birth_Registration_Form.pdf',data:data});
+    msg.textContent='PDF save ho gayi ✓';
+  }catch(e){
+    wrap.style.transform=old;
+    msg.textContent=(e&&e.code==='declined')?'Download cancel hua.':'Error: '+((e&&e.message)||e);
+  }finally{btn.disabled=false;}
+};
+</script>
+</body>
+</html>

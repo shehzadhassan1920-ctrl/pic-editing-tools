@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ID Photo 160 × 200 – Auto Face Crop, JPEG & PDF | Shehzad Pic Resize Pro</title>
+<meta name="description" content="Upload a photo and get an automatic head-to-chest crop at 160 × 200, ready to download as JPEG or PDF. Works in your browser.">
+<style>
+:root{--bg:#f5f6f8;--tx:#15181d;--mu:#5d6673;--pn:#fff;--bd:#d9dde3;--ac:#0b6b3a}
+@media (prefers-color-scheme:dark){:root{--bg:#14171b;--tx:#eceff3;--mu:#9aa4b2;--pn:#1d2127;--bd:#363c45;--ac:#3fb67a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,Arial,sans-serif;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+.w{max-width:440px;margin:0 auto;padding:18px 16px 40px}
+a.h{color:var(--mu);text-decoration:none;font-size:14px}
+h1{font-size:22px;margin:10px 0 4px}
+p{margin:0 0 14px;color:var(--mu);font-size:14px}
+button{font:inherit;font-weight:600;font-size:15px;padding:9px 16px;border-radius:10px;border:1px solid var(--bd);background:var(--pn);color:var(--tx);cursor:pointer}
+button.p{background:var(--ac);border-color:var(--ac);color:#fff}
+button:disabled{opacity:.55}
+#box{margin-top:18px;text-align:center}
+canvas{display:block;margin:0 auto 12px;width:200px;height:250px;border:1px solid var(--bd);background:#fff;image-rendering:auto}
+#acts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+#st{min-height:20px;margin-top:10px;font-size:14px;color:var(--mu);text-align:center}
+#md{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;padding:20px;z-index:20}
+#md.on{display:flex}
+#md div{background:var(--pn);border:1px solid var(--bd);border-radius:14px;padding:22px 20px;max-width:340px;width:100%;text-align:center}
+#md h2{margin:0 0 6px;font-size:18px}
+#md p{margin:0 0 16px}
+.seg{display:flex;gap:6px;justify-content:center;margin:0 0 12px}.seg button{padding:7px 14px;font-size:14px}.seg button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+</style>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="twitter:title" content="ID Photo 160 × 200 – Auto Face Crop, JPEG &amp; PDF | Shehzad Pic Resize Pro">
+<meta name="twitter:description" content="Upload a photo and get an automatic head-to-chest crop at 160 × 200, ready to download as JPEG or PDF. Works in your browser.">
+<meta name="twitter:image" content="https://shehzadeditpics.github.io/banner.jpg">
+<meta property="og:site_name" content="Shehzad Edit Pics">
+<meta property="og:title" content="ID Photo 160 × 200 – Auto Face Crop, JPEG &amp; PDF | Shehzad Pic Resize Pro">
+<meta property="og:description" content="Upload a photo and get an automatic head-to-chest crop at 160 × 200, ready to download as JPEG or PDF. Works in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shehzadeditpics.github.io/id-photo-160x200.html">
+<meta property="og:image" content="https://shehzadeditpics.github.io/banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#8438df">
+<script src="pwa.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://shehzadeditpics.github.io/"},{"@type":"ListItem","position":2,"name":"ID Photo 160 × 200","item":"https://shehzadeditpics.github.io/id-photo-160x200.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"ID Photo 160 × 200","url":"https://shehzadeditpics.github.io/id-photo-160x200.html","description":"Upload a photo and get an automatic head-to-chest crop at 160 × 200, ready to download as JPEG or PDF. Works in your browser.","applicationCategory":"MultimediaApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@type":"Organization","name":"Shehzad Edit Pics","url":"https://shehzadeditpics.github.io/"}}</script>
+<link rel="icon" href="icon-192.png"><link rel="stylesheet" href="studio.css"><script src="studio-common.js" defer></script>
+<link rel="stylesheet" href="fonts.css">
+</head>
+<body class="studio-standalone" data-page="id-photo-160x200"><div class="w">
+<a class="h" href="index.html">← Home</a>
+<h1>ID Photo 160 × 200</h1>
+<p>Choose a photo. It is cropped from head to chest and resized to 160 × 200 pixels.</p>
+<input type="file" id="f" accept="image/*" hidden>
+<button class="p" id="pick">Choose photo</button>
+<div id="st"></div>
+<div id="box" hidden>
+<canvas id="out" width="160" height="200"></canvas>
+<div class="seg" id="seg"><button data-b="orig" class="on">Original</button><button data-b="#ffffff">White</button><button data-b="blue">Blue</button></div>
+<div id="acts"><button id="jpg">Download JPEG</button><button id="pdf">Download PDF</button></div>
+</div>
+</div>
+<div id="md" role="alertdialog" aria-modal="true"><div><h2 id="mt">Eyes Or Face Not Detected</h2><p id="mp">Please choose a clear photo where the face is visible and not blurred.</p><button class="p" id="ok">OK</button></div></div>
+<script src="vendor/jspdf.umd.min.js"></script>
+<script src="id-photo-model.js"></script>
+<script>
+
+
+const FAURL='vendor/face-api.js';let faP=null;
+function faLoad(){return faP||(faP=new Promise((res,rej)=>{const s=document.createElement('script');s.src=FAURL;s.onload=async()=>{try{const f=window.faceapi,tf=f.tf;try{await tf.setBackend('webgl')}catch(e){}if(tf.getBackend()!=='webgl')await tf.setBackend('cpu');await tf.ready();const mk=m=>{const bin=atob(m.b),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return f.tf.io.decodeWeights(u.buffer,m.m)};await f.nets.tinyFaceDetector.loadFromWeightMap(mk(FM.td));await f.nets.faceLandmark68TinyNet.loadFromWeightMap(mk(FM.lm));res(f)}catch(e){rej(e)}};s.onerror=()=>rej(new Error('script not reachable'));document.head.appendChild(s)}).catch(e=>{faP=null;throw e}))}
+const $=s=>document.querySelector(s),cv=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+async function findFace(I){const f=await faLoad(),k=Math.min(1,960/Math.max(I.naturalWidth,I.naturalHeight)),c=cv(Math.round(I.naturalWidth*k),Math.round(I.naturalHeight*k));c.getContext('2d').drawImage(I,0,0,c.width,c.height);
+const r=await f.detectAllFaces(c,new f.TinyFaceDetectorOptions({inputSize:512,scoreThreshold:.4})).withFaceLandmarks(true);if(!r.length)return null;
+r.sort((a,b)=>b.detection.box.area-a.detection.box.area);const L=r[0].landmarks,m=p=>({x:p.reduce((s,q)=>s+q.x,0)/p.length/k,y:p.reduce((s,q)=>s+q.y,0)/p.length/k});let a=m(L.getLeftEye()),b=m(L.getRightEye());if(a.x>b.x)[a,b]=[b,a];
+return{ex:(a.x+b.x)/2,ey:(a.y+b.y)/2,d:Math.hypot(b.x-a.x,b.y-a.y),ang:Math.atan2(b.y-a.y,b.x-a.x)}}
+let segP=null;
+function segLoad(f){return segP||(segP=(async()=>{const bin=atob(FM.seg.b),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return f.tf.loadGraphModel(f.tf.io.fromMemory({modelTopology:FM.seg.t,weightSpecs:FM.seg.m,weightData:u.buffer,format:'graph-model'}))})().catch(e=>{segP=null;throw e}))}
+function box(a,w,h,r){const t=new Float32Array(w*h),o=new Float32Array(w*h),k=2*r+1;for(let y=0;y<h;y++){const q=y*w;let s=0;for(let x=-r;x<=r;x++)s+=a[q+Math.min(w-1,Math.max(0,x))];for(let x=0;x<w;x++){t[q+x]=s/k;s+=a[q+Math.min(w-1,x+r+1)]-a[q+Math.max(0,x-r)]}}
+for(let x=0;x<w;x++){let s=0;for(let y=-r;y<=r;y++)s+=t[Math.min(h-1,Math.max(0,y))*w+x];for(let y=0;y<h;y++){o[y*w+x]=s/k;s+=t[Math.min(h-1,y+r+1)*w+x]-t[Math.max(0,y-r)*w+x]}}return o}
+function guided(I,P,w,h,r,e){const n=w*h,IP=new Float32Array(n),II=new Float32Array(n);for(let i=0;i<n;i++){IP[i]=I[i]*P[i];II[i]=I[i]*I[i]}const mI=box(I,w,h,r),mP=box(P,w,h,r),mIP=box(IP,w,h,r),mII=box(II,w,h,r),A=new Float32Array(n),B=new Float32Array(n);
+for(let i=0;i<n;i++){const v=mII[i]-mI[i]*mI[i],c=mIP[i]-mI[i]*mP[i];A[i]=c/(v+e);B[i]=mP[i]-A[i]*mI[i]}const mA=box(A,w,h,r),mB=box(B,w,h,r),Q=new Float32Array(n);for(let i=0;i<n;i++)Q[i]=mA[i]*I[i]+mB[i];return Q}
+async function bgAlpha(c){const f=await faLoad(),m=await segLoad(f),tf=f.tf,p=tf.tidy(()=>{const x=tf.image.resizeBilinear(tf.browser.fromPixels(c),[256,256]).div(255).expandDims(0),o=m.predict(x);return Array.isArray(o)?o[0]:o}),d=await p.data();p.dispose();
+const w=c.width,h=c.height,n=w*h,pc=cv(256,256),px=pc.getContext('2d'),im=px.createImageData(256,256);for(let i=0;i<65536;i++){const v=Math.max(0,Math.min(255,d[i]*255));im.data[i*4]=im.data[i*4+1]=im.data[i*4+2]=v;im.data[i*4+3]=255}px.putImageData(im,0,0);
+const uc=cv(w,h),ux=uc.getContext('2d');ux.imageSmoothingQuality='high';ux.drawImage(pc,0,0,w,h);const u=ux.getImageData(0,0,w,h).data,g=c.getContext('2d').getImageData(0,0,w,h).data,P=new Float32Array(n),I=new Float32Array(n);
+for(let i=0;i<n;i++){P[i]=u[i*4]/255;I[i]=(g[i*4]*.299+g[i*4+1]*.587+g[i*4+2]*.114)/255}
+const Q=guided(I,P,w,h,Math.max(4,Math.round(Math.max(w,h)/60)),.003),a=new Float32Array(n);for(let i=0;i<n;i++){const t=Math.min(1,Math.max(0,(Q[i]-.35)/.45));a[i]=t*t*(3-2*t)}return{a,w,h}}
+function bgComp(c,al,hex){const w=c.width,h=c.height,o=cv(w,h),s=c.getContext('2d').getImageData(0,0,w,h),d=s.data,a=al.a,R=parseInt(hex.slice(1,3),16),G=parseInt(hex.slice(3,5),16),Bl=parseInt(hex.slice(5,7),16);let sr=0,sg=0,sb=0,k=0;
+for(let i=0;i<w*h;i++)if(a[i]<.03){sr+=d[i*4];sg+=d[i*4+1];sb+=d[i*4+2];k++}const hb=k>200,br=sr/k,bgc=sg/k,bb=sb/k,cl=v=>v<0?0:v>255?255:v;
+for(let i=0;i<w*h;i++){const t=a[i],j=i*4;if(t>=.97)continue;if(t<=.03){d[j]=R;d[j+1]=G;d[j+2]=Bl;continue}let r=d[j],g=d[j+1],b=d[j+2];if(hb){const u=Math.max(t,.25);r=cl((r-(1-t)*br)/u);g=cl((g-(1-t)*bgc)/u);b=cl((b-(1-t)*bb)/u)}d[j]=r*t+R*(1-t);d[j+1]=g*t+G*(1-t);d[j+2]=b*t+Bl*(1-t)}
+o.getContext('2d').putImageData(s,0,0);o.tw=c.tw;o.th=c.th;return o}
+const W=160,H=200,BLUR_MIN=20;
+function pop(t,m){$('#mt').textContent=t;$('#mp').textContent=m||'';$('#md').classList.add('on')}
+$('#ok').onclick=()=>$('#md').classList.remove('on');
+const st=t=>$('#st').textContent=t||'';
+function crop(I,FA){
+  const K=4,c=cv(W*K,H*K),x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.imageSmoothingQuality='high';
+  const s=(H*K)/(FA.d*5.1);x.translate(W*K/2,.43*H*K);if(Math.abs(FA.ang)<0.26)x.rotate(-FA.ang);x.scale(s,s);x.translate(-FA.ex,-FA.ey);x.drawImage(I,0,0);
+  let cur=c;while(cur.width>W){const n=cv(Math.max(W,cur.width/2),Math.max(H,cur.height/2)),y=n.getContext('2d');y.imageSmoothingQuality='high';y.drawImage(cur,0,0,n.width,n.height);cur=n}
+  return cur}
+function sharp(c){const d=c.getContext('2d').getImageData(30,30,100,120).data,w=100,h=120,g=new Float32Array(w*h);for(let i=0;i<w*h;i++)g[i]=d[i*4]*.3+d[i*4+1]*.59+d[i*4+2]*.11;
+  let n=0,sum=0,sq=0;for(let y=1;y<h-1;y++)for(let x=1;x<w-1;x++){const i=y*w+x,l=4*g[i]-g[i-1]-g[i+1]-g[i-w]-g[i+w];sum+=l;sq+=l*l;n++}
+  const m=sum/n;return sq/n-m*m}
+let busy=false,BASE=null,AC=null;
+async function setBg(b){
+  if(!BASE)return;
+  const x=$('#out').getContext('2d'),bs=document.querySelectorAll('#seg button'),mark=v=>bs.forEach(e=>e.classList.toggle('on',e.dataset.b===v));
+  if(b==='orig'){x.drawImage(BASE,0,0);mark(b);return}
+  const hex=b==='blue'?'#2a66b8':b;
+  bs.forEach(e=>e.disabled=true);
+  try{
+    if(!AC){st('Changing the background… the first time takes a few seconds.');AC=await bgAlpha(BASE)}
+    x.drawImage(bgComp(BASE,AC,hex),0,0);mark(b);st('Done. Size: 160 × 200');
+  }catch(e){AC=null;x.drawImage(BASE,0,0);mark('orig');st('The background could not be changed. The photo is kept as it is.')}
+  finally{bs.forEach(e=>e.disabled=false)}
+}
+$('#seg').onclick=e=>{const b=e.target.closest('button');if(b&&!b.disabled)setBg(b.dataset.b)};
+async function run(file){
+  if(busy)return;busy=true;$('#box').hidden=true;$('#pick').disabled=true;
+  try{
+    st('Checking photo…');
+    const url=URL.createObjectURL(file),I=new Image();I.src=url;
+    try{await I.decode()}catch(e){URL.revokeObjectURL(url);pop('Photo cannot be opened','Please choose a JPG or PNG photo.');return}
+    if(I.naturalWidth*I.naturalHeight>50000000||Math.max(I.naturalWidth,I.naturalHeight)>16384){URL.revokeObjectURL(url);pop("Photo is too large","Use a photo under 50 megapixels and 16,384 pixels per side.");return}
+    let FA;
+    try{FA=await findFace(I)}catch(e){URL.revokeObjectURL(url);pop('Could not load the face detector','The bundled detector could not start on this device. Try an updated browser.');return}
+    if(!FA){URL.revokeObjectURL(url);pop('Eyes Or Face Not Detected','Please choose a clear photo where the face is visible and not blurred.');return}
+    const out=crop(I,FA);URL.revokeObjectURL(url);
+    if(sharp(out)<BLUR_MIN){pop('Eyes Or Face Not Detected','The photo looks blurred. Please choose a clear photo.');return}
+    BASE=out;AC=null;await setBg('orig');$('#box').hidden=false;st('Done. Size: 160 × 200');
+  }finally{busy=false;$('#pick').disabled=false;if($('#box').hidden&&!$('#md').classList.contains('on'))st('')}
+}
+$('#pick').onclick=()=>$('#f').click();
+$('#f').onchange=e=>{const f=e.target.files[0];e.target.value='';if(f)run(f)};
+function save(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+$('#jpg').onclick=()=>$('#out').toBlob(b=>save(b,'id-photo-160x200.jpg'),'image/jpeg',.95);
+$('#pdf').onclick=()=>{try{const {jsPDF}=window.jspdf,p=new jsPDF({unit:'pt',format:[W,H]});p.addImage($('#out').toDataURL('image/jpeg',.95),'JPEG',0,0,W,H);p.save('id-photo-160x200.pdf')}catch(e){pop('PDF could not be made','Please try again.')}};
+</script></body></html>
